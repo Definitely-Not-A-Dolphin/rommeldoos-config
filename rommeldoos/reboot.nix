@@ -13,9 +13,7 @@ in
     };
 
     services.${name} = {
-      script = ''
-        ${pkgs.sudo}/bin/sudo reboot
-      '';
+      script = "${pkgs.sudo}/bin/sudo reboot";
       serviceConfig = {
         Type = "oneshot";
         User = "root";

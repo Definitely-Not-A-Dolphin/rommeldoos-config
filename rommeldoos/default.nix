@@ -7,10 +7,13 @@
     ./networking.nix
     ./raspi-compat.nix
     ./reboot.nix
+
+    ./services/frog-with-a-knife.nix
   ];
 
   environment.systemPackages = with pkgs; [
     # Core 0
+    cloudflared
     curl
     firewalld
     git
